@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grafik Mutaba'ah</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="dashboard-header">
+            <div class="header-left">
+                <span class="icon-dashboard">🕌</span>
+                <div class="header-info">
+                    <h2>Dashboard</h2>
+                    <p>Mahasiswa area</p>
+                </div>
+            </div>
+            <a href="menuutamamahasiswa.html" class="back-icon">
+                ⬅️
+            </a>
+        </div>
+
+        <div class="main-content">
+            
+            <div class="graph-card">
+                <h3>Proporsi Sholat Jamaah (Minggu Ini)</h3>
+                
+                <div class="pie-chart-placeholder">
+                    <div style="font-size: 1.5em; background-color: rgba(255, 255, 255, 0.8); padding: 5px 10px; border-radius: 5px; color: #333;">
+                        5 Waktu (Full)<br>2 Hari
+                    </div>
+                </div>
+
+                <div class="legend">
+                    <div class="legend-item">
+                        <span class="legend-color color-hijau"></span> 5 Waktu (Full)
+                    </div>
+                    <div class="legend-item">
+                        <span class="legend-color color-orange"></span> Bolong/Masbuk
+                    </div>
+                </div>
+            </div>
+
+            <div class="graph-card">
+                <h3>Tren Tilawah Harian</h3>
+
+                <div class="bar-chart-placeholder">
+                    <div class="bar" style="height: 75%;">
+                         <span class="x-axis-label" style="left: -15px;">2025-11-23</span>
+                    </div>
+                    <div class="bar" style="height: 40%;">
+                        <span class="x-axis-label" style="left: -15px;">2025-11-24</span>
+                    </div>
+                    <div class="bar" style="height: 90%;">
+                         <span class="x-axis-label" style="left: -15px;">2025-11-25</span>
+                    </div>
+                </div>
+                
+                <div style="text-align:center; margin-top:30px; font-size:0.9em; color:#555;">
+                     Halaman Qur'an (Simulasi Data)
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Admin Mutaba'ah</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container dashboard-container">
+        <div class="dashboard-header admin-header">
+            <div class="header-left">
+                <span class="icon-dashboard">🕌</span>
+                <div class="header-info">
+                    <h2>Dashboard</h2>
+                    <p style="color: #663399; font-weight: bold;">Admin area</p>
+                </div>
+            </div>
+            <div class="header-right-icons">
+                 <a href="pengaturan.html" class="setting-icon">
+                    ⚙️
+                </a>
+                <a href="login.html" class="logout-icon" onclick="handleLogout()">
+                    ➡️
+                </a>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="greeting">
+                <h1>Assalamu'alaikum Admin !</h1>
+                <p>Pantau Aktivitas Ibadah Mahasiswa</p>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <p class="stat-label">👥 Total Pembina</p>
+                    <h2 class="stat-value" id="totalPembina">3</h2>
+                </div>
+                
+                <div class="stat-card">
+                    <p class="stat-label">👨‍🎓 Total Mahasiswa</p>
+                    <h2 class="stat-value" id="totalMahasiswa">3</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p class="stat-label">⏱️ Rata-Rata Shalat</p>
+                    <h2 class="stat-value" id="rataShalat">4.80</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p class="stat-label">📖 Total Tilawah (halaman)</p>
+                    <h2 class="stat-value" id="totalTilawah">30</h2>
+                </div>
+            </div>
+
+            <div class="pembina-management-card">
+                <h3>Manajemen Pembina Aktif (<span id="countPembina">3</span>)</h3>
+                
+                <div class="table-responsive">
+                    <table class="pembina-table">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Nama Pembina</th>
+                                <th>Jumlah Mhs.</th>
+                                <th>Rata² Shalat</th>
+                                <th>Aktivitas Terakhir</th>
+                                <th>Tanggal Update</th>
+                                <th>Aksi</th>
+                            </tr>
+                        </thead>
+                        <tbody id="pembinaTableBody">
+                            <tr><td>M-001</td><td>Bapak Rijal</td><td>15</td><td><span class="rating-box good">4.8 / 5.0</span></td><td>Mengisi Laporan Tilawah</td><td>2025/12/07</td><td><button class="btn btn-hapus">Hapus</button></td></tr>
+                            <tr><td>M-002</td><td>Ibu Nabila</td><td>12</td><td><span class="rating-box excellent">4.5 / 5.0</span></td><td>Memantau 2025/12/06</td><td>2025/12/06</td><td><button class="btn btn-hapus">Hapus</button></td></tr>
+                            <tr><td>M-003</td><td>Kak Fikri</td><td>20</td><td><span class="rating-box excellent">4.9 / 5.0</span></td><td>Menyusun jadwal hala'ah</td><td>2025/12/07</td><td><button class="btn btn-hapus">Hapus</button></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

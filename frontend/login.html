@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masuk - Mutaba'ah Mahasiswa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <span class="icon-chart">📈</span>
+            <h1>Mutaba'ah Mahasiswa</h1>
+        </div>
+        
+        <form id="loginForm" onsubmit="handleLogin(event)">
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" class="input-field" placeholder="email@example.com" required>
+            </div>
+            <div class="form-group">
+                <label for="password">Kata Sandi</label>
+                <div class="input-wrapper">
+                    <input type="password" id="password" class="input-field" placeholder="******" required>
+                    <span class="password-toggle" onclick="togglePassword('password')">🚫</span>
+                </div>
+            </div>
+
+            <div class="btn-group">
+                <button type="submit" class="btn btn-primary">Login</button>
+                <a href="register.html" class="btn btn-secondary">Daftar Akun</a>
+                <a href="lupasandi.html" class="btn btn-secondary">Lupa Kata Sandi</a>
+            </div>
+        </form>
+    </div>
+    <script src="app.js"></script>
+    <script>
+        // Memuat nilai default untuk testing (memerlukan app.js)
+        document.getElementById('email').value = localStorage.getItem('userEmail') || 'mhs@example.com';
+        document.getElementById('password').value = localStorage.getItem('userPassword') || '123456';
+    </script>
+</body>
+</html>

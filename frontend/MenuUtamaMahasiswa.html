@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Mahasiswa Mutaba'ah</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container dashboard-container">
+        <div class="dashboard-header mahasiswa-header">
+            <div class="header-left">
+                <span class="icon-dashboard">🕌</span>
+                <div class="header-info">
+                    <h2>Dashboard</h2>
+                    <p style="color: #007bff; font-weight: bold;">Mahasiswa area</p>
+                </div>
+            </div>
+            <div class="header-right-icons">
+                <a href="pengaturan.html" class="setting-icon">
+                    ⚙️
+                </a>
+                <a href="login.html" class="logout-icon" onclick="handleLogout()">
+                    ➡️
+                </a>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="greeting">
+                <h1>Assalamu'alaikum Mahasiswa !</h1>
+                <p>Pantau Aktivitas Ibadah Anda</p>
+            </div>
+            
+            <div class="stats-mini-grid">
+                <div class="stat-mini-card">
+                    <p class="stat-mini-label">RATA - RATA SHALAT JAMAAH</p>
+                    <h2 class="stat-mini-value">4.7 / 5 waktu</h2>
+                </div>
+                <div class="stat-mini-card">
+                    <p class="stat-mini-label">TOTAL TILAWAH {SEMESTER}</p>
+                    <h2 class="stat-mini-value">11 Halaman</h2>
+                </div>
+                <div class="stat-mini-card">
+                    <p class="stat-mini-label">KEAKTIFAN LAPORAN</p>
+                    <h2 class="stat-mini-value">3 Hari</h2>
+                </div>
+            </div>
+            
+            <div class="action-card green-border">
+                <div class="card-title">Isi Mutaba'ah Harian</div>
+                <div class="card-subtitle">Status Formulir Terbuka</div>
+                <div class="action-buttons">
+                    <a href="https://forms.gle/CMCXT5ZQWcJJmhn1A" target="_blank" class="btn btn-action-primary">
+                        Buka Gform
+                    </a>
+                    <button class="btn btn-action-secondary">
+                        Simulasi Kirim Data
+                    </button>
+                </div>
+            </div>
+
+            <div class="action-card green-border">
+                <div class="card-title">Lihat Rekapan Mingguan Anda</div>
+                <div class="card-subtitle">Tersedia Grafik Mingguan Anda juga</div>
+                <div class="action-buttons">
+                    <a href="lihatrekapan.html" class="btn btn-action-primary">
+                        Lihat Rekapan
+                    </a>
+                    <a href="lihatgrafik.html" class="btn btn-action-secondary">
+                        Lihat Grafik
+                    </a>
+                </div>
+            </div>
+            
+            <div class="riwayat-card">
+                <h3>Riwayat Data (Dari Google sheet)</h3>
+                <div class="table-responsive">
+                    <table class="riwayat-table">
+                        <thead>
+                            <tr>
+                                <th>Tanggal</th>
+                                <th>Shalat Berjamaah</th>
+                                <th>Tilawah</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>2025-11-23</td><td>5 waktu</td><td>4 halaman</td></tr>
+                            <tr><td>2025-11-24</td><td>4 waktu</td><td>2 halaman</td></tr>
+                            <tr><td>2025-11-25</td><td>5 waktu</td><td>5 halaman</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

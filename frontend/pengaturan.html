@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pengaturan Akun - Mutaba'ah</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container dashboard-container">
+        <div class="dashboard-header">
+            <div class="header-left">
+                <span class="icon-dashboard">⚙️</span>
+                <div class="header-info">
+                    <h2>Pengaturan Sistem</h2>
+                    <p id="roleTitle">Pengaturan Umum</p>
+                </div>
+            </div>
+            <a href="#" class="logout-icon" onclick="goToDashboard()">
+                🏠
+            </a>
+        </div>
+
+        <div class="main-content">
+            <div class="pengaturan-card">
+                <h3>Kelola Akun Saya</h3>
+                <ul>
+                    <li><a href="resetpassword.html">Ganti Kata Sandi</a></li>
+                    <li><a href="#">Perbarui Profil (Nama, Email, dll.)</a></li>
+                    <li><a href="#" onclick="handleLogout()">Keluar (Logout)</a></li>
+                </ul>
+            </div>
+
+            <div class="pengaturan-card role-specific" id="adminSettings" style="display: none;">
+                <h3>Pengaturan Administrasi</h3>
+                <ul>
+                    <li><a href="#">Manajemen Pengguna Baru</a></li>
+                    <li><a href="#">Kelola Kelompok Binaan</a></li>
+                    <li><a href="#">Atur Periode Mutaba'ah</a></li>
+                </ul>
+            </div>
+            
+            <div class="pengaturan-card">
+                <h3>Informasi & Bantuan</h3>
+                <ul>
+                    <li><a href="#">Bantuan & FAQ</a></li>
+                    <li><a href="#">Tentang Aplikasi</a></li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+    <script src="app.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Mengambil peran dari localStorage (menggunakan 'userRole' sebagai fallback)
+            const role = localStorage.getItem('activeRole') || localStorage.getItem('userRole') || 'mahasiswa';
+            document.getElementById('roleTitle').textContent = `Pengaturan Akun ${role.toUpperCase()}`;
+            
+            const adminSettings = document.getElementById('adminSettings');
+            if (role === 'admin' || role === 'pembina') {
+                adminSettings.style.display = 'block';
+            }
+        });
+
+        function goToDashboard() {
+            const role = localStorage.getItem('activeRole') || localStorage.getItem('userRole') || 'mahasiswa';
+            if (role === 'admin') {
+                window.location.href = 'MenuUtamaAdmin.html';
+            } else if (role === 'pembina') {
+                window.location.href = 'menuutamapembina.html';
+            } else {
+                window.location.href = 'menuutamamahasiswa.html';
+            }
+        }
+    </script>
+</body>
+</html>

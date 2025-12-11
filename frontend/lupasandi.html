@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lupa Kata Sandi - Mutaba'ah Mahasiswa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="icon-circle"></div>
+            <h1>Mutaba'ah Mahasiswa</h1>
+        </div>
+
+        <form id="resetPasswordForm" onsubmit="handleResetPassword(event)">
+            <div class="form-group">
+                <label for="reset-email">Input Email</label>
+                <input type="email" id="reset-email" class="input-field" placeholder="Email terdaftar" required>
+            </div>
+            <div class="form-group">
+                <label for="new-password">Kata Sandi Baru</label>
+                <div class="input-wrapper">
+                    <input type="password" id="new-password" class="input-field" required>
+                    <span class="password-toggle" onclick="togglePassword('new-password')"></span>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="confirm-password">Konfirmasi Kata Sandi</label>
+                <div class="input-wrapper">
+                    <input type="password" id="confirm-password" class="input-field" required>
+                    <span class="password-toggle" onclick="togglePassword('confirm-password')"></span>
+                </div>
+            </div>
+            <button type="submit" class="btn btn-login">Ubah Sandi</button>
+        </form>
+        
+        <p class="footer-link">Ingat Akun? <a href="login.html">Kembali ke Login</a></p>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
